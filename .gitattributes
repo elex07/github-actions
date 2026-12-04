@@ -1,0 +1,12 @@
+# Exclude frontend/static files from language stats so Java stands out
+*.html linguist-vendored
+*.css linguist-vendored
+*.js linguist-vendored
+*.jpg linguist-vendored
+*.png linguist-vendored
+
+# If specific directories contain generated/vendored assets, exclude them too
+# path/to/static/** linguist-vendored
+
+# If your Java files are in a folder Linguist treats as vendored/generated, un-vendor it:
+# path/to/java/** -linguist-vendored
